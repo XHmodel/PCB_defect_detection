@@ -1,0 +1,16 @@
+# PCB缺陷检测数据集配置
+path: E:/PythonProject/PCB_defect detecting/dataset/PCB_datas
+
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: missing_hole
+  1: mouse_bite
+  2: open_circuit
+  3: short
+  4: spur
+  5: spurious_copper
+
+nc: 6

@@ -1,0 +1,51 @@
+# ==================== Python 环境 ====================
+# conda 环境名称: pcb_env
+# Python 版本: 3.10
+
+# ==================== 深度学习框架 ====================
+torch==2.6.0+cu124              # PyTorch GPU版 (CUDA 12.4)
+torchvision==0.27.0             # PyTorch视觉库
+torchaudio==2.6.0+cu124         # PyTorch音频库
+
+# ==================== 核心模型库 ====================
+ultralytics==8.4.53             # YOLOv8 (最终使用的检测模型)
+anomalib==2.4.2                 # Intel异常检测库 (Patchcore等，探索阶段使用)
+
+# ==================== 数据处理与增强 ====================
+opencv-python==4.13.0.92        # OpenCV，图像读取/修复/处理
+albumentations==1.4.0           # 数据增强 (翻转、旋转、CutMix等)
+Pillow==12.2.0                  # PIL图像处理
+numpy==2.2.6                    # 科学计算
+scipy==1.15.3                   # 科学计算
+pandas==2.3.3                   # 数据处理
+
+# ==================== 模型组件与工具 ====================
+timm==1.0.27                    # PyTorch图像模型库 (wide_resnet50_2等backbone)
+lightning==2.6.4                # PyTorch Lightning (Anomalib底层依赖)
+torchmetrics==1.9.0             # 评估指标
+transformers==5.9.0             # HuggingFace transformers
+huggingface-hub==1.16.1         # HuggingFace模型下载 (探索阶段使用)
+
+# ==================== 可视化与日志 ====================
+matplotlib==3.10.9              # 数据可视化
+tensorboard==2.20.0             # 训练日志可视化
+
+# ==================== 其他工具 ====================
+PyYAML==6.0.3                   # YAML配置文件解析
+tqdm==4.67.3                    # 进度条
+requests==2.34.2                # HTTP请求
+certifi==2026.5.20              # SSL证书
+
+# ==================== 已卸载（探索阶段使用，最终未保留） ====================
+# mlflow==3.12.0                 # 实验追踪 (因报错已卸载)
+# comet_ml==3.58.0               # 实验追踪 (因报错已卸载)
+
+# ==================== 注意事项 ====================
+# 1. torch 必须安装 CUDA 版本，使用以下命令:
+#    pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
+#
+# 2. anomalib 安装命令:
+#    pip install anomalib[full]
+#
+# 3. 如果在安装albumentations时遇到依赖冲突,可尝试:
+#    pip install albumentations==1.4.0
